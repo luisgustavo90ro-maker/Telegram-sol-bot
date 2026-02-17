@@ -18,12 +18,12 @@ load_dotenv()
 
 BOT_NAME = "Crypto Facinni IA"
 
-TG_BOT_TOKEN = os.getenv("TG_BOT_TOKEN", "").strip()
+TG_BOT_TOKEN = os.getenv("TG_BOT_TOKEN", "7978221347:AAGJ3GM1iDrF_-8N1EBHyaXGhEpw546_nSE").strip()
 if not TG_BOT_TOKEN:
     raise RuntimeError("Defina TG_BOT_TOKEN")
 
 # Grupo VIP (o bot precisa ser ADMIN do grupo para criar link de convite)
-VIP_GROUP_ID = os.getenv("VIP_GROUP_ID", "").strip()
+VIP_GROUP_ID = os.getenv("VIP_GROUP_ID", "-5120450650").strip()
 if not VIP_GROUP_ID:
     raise RuntimeError("Defina VIP_GROUP_ID (ex: -1001234567890)")
 
